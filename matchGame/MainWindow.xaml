@@ -40,6 +40,7 @@
         <TextBlock Text="?" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="3" Grid.Column="1" FontSize="36" MouseDown="TextBlock_MouseDown"/>
         <TextBlock Text="?" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="3" Grid.Column="2" FontSize="36" MouseDown="TextBlock_MouseDown"/>
         <TextBlock Text="?" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="3" Grid.Column="3" FontSize="36" MouseDown="TextBlock_MouseDown"/>
+        <TextBlock x:Name="timeTextBlock" TextWrapping="Wrap" Text="Elapsed time" RenderTransformOrigin="0.245,0.397" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="36" Grid.Row="4" Grid.ColumnSpan="4" MouseDown="timeTextBlock_MouseDown"/>
 
 
 
