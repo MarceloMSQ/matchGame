@@ -19,11 +19,11 @@ namespace matchGame
         public MainWindow()
         {
             InitializeComponent();
-            setUpGame();
+            SetUpGame();
 
         }
 
-        private void setUpGame()
+        private void SetUpGame()
         {
             
             List<string> animalEmoji = new List<string>()
