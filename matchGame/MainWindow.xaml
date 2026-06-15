@@ -21,7 +21,7 @@
             <RowDefinition/>
             <RowDefinition/>
         </Grid.RowDefinitions>
-        <TextBlock Text="?" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="36"/>
+        <TextBlock Text="?" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="36" MouseDown="TextBlock_MouseDown"/>
         <TextBlock Text="?" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Column="1" FontSize="36"/>
         <TextBlock Text="?" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Column="2" FontSize="36"/>
         <TextBlock Text="?" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Column="3" FontSize="36"/>

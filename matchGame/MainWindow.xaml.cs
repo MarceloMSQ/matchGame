@@ -25,10 +25,11 @@ namespace matchGame
 
         private void setUpGame()
         {
+            
             List<string> animalEmoji = new List<string>()
             {
                 "🐶", "🐶",
-                "🐱", "🐱",
+                "🐱", "🐱", 
                 "🐭", "🐭",
                 "🐹", "🐹",
                 "🐰", "🐰",
@@ -48,6 +49,11 @@ namespace matchGame
                 animalEmoji.RemoveAt(index);
 
             }
+
+        }
+
+        private void TextBlock_MouseDown(object sender, MouseButtonEventArgs e)
+        {
 
         }
     }
